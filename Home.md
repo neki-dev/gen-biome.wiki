@@ -1,1 +1,3 @@
-Welcome to the gen-biome wiki!
+- [Map parameters](https://github.com/neki-dev/gen-biome/wiki/Map-parameters)
+- [Layer parameters](https://github.com/neki-dev/gen-biome/wiki/Layer-parameters)
+- [Biome parameters](https://github.com/neki-dev/gen-biome/wiki/Biome-parameters)
