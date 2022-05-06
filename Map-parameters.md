@@ -8,5 +8,5 @@
 
 - ### layers
 Список слоев карты. Можно дополнить в дальнейшем.
-  - Type: _BiomeLayer[]_
+  - Type: _[BiomeLayer](https://github.com/neki-dev/gen-biome/wiki/Layer-parameters)[]_
   - Default: _[]_
