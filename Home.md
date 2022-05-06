@@ -1,5 +1,5 @@
 - [Functional](https://github.com/neki-dev/gen-biome/wiki/Functional)
-- [Map](https://github.com/neki-dev/gen-biome/wiki/Map)
+- [Map parameters](https://github.com/neki-dev/gen-biome/wiki/Map-parameters)
 - [Layer](https://github.com/neki-dev/gen-biome/wiki/Layer)
 - [Biome](https://github.com/neki-dev/gen-biome/wiki/Biome)
 - [Examples](https://github.com/neki-dev/gen-biome/wiki/Examples)
