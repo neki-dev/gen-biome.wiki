@@ -1,31 +1,37 @@
-## Map create
+# Подготовка
+
+**Создание экземпляра карты.**
 ```js
 const gb = new GenBiome(parameters: MapParameters)
 ```
 - Args
   - parameters: [MapParameters](https://github.com/neki-dev/gen-biome/wiki/Map-parameters)
 
-### Add layer to map
+**Добавление слоя на карту.**
 ```js
 gb.addLayer(layer: BiomeLayer)
 ```
 - Args
   - layer: [BiomeLayer](https://github.com/neki-dev/gen-biome/wiki/Layer-parameters)
 
-## Generation
+# Генерация
+
+**Сгенерировать карту.**
 ```js
 gb.generate()
 ```
+**Обновить зерно генерации**. Используйте, если каждый раз необходима уникальная генерация.
 ```js
 gb.refreshSeed()
 ```
 
-## Using
+# Использование
 
 **Получить исходную матрицу карты.**
 ```js
-gb.data
+gb.data: Biome[][]
 ```
+- Returns: _[Biome](https://github.com/neki-dev/gen-biome/wiki/Biome-parameters)[][]_
 
 **Получить матрицу карты со значениями tileIndex.**
 ```js
@@ -43,6 +49,9 @@ gb.getCollideMatrix(): (1 | 0)[][]
 ```js
 gb.pickBiomeAt(x: number, y: number): Biome | null
 ```
+- Args
+  - x: _number_ - Позиция X
+  - y: _number_ - Позиция Y
 - Returns: _[Biome](https://github.com/neki-dev/gen-biome/wiki/Biome-parameters)_
 
 **Получение данных всех биомов карты.**
