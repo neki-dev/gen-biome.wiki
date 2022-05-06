@@ -1,6 +1,6 @@
 - ### biomes
 Список биомов слоя. 
-  - Type: _[Biome](https://github.com/neki-dev/gen-biome/wiki/Biome-parameters)[]_
+  - Type: _[Biome](https://github.com/neki-dev/gen-biome/wiki/Biome)[]_
 
 - ### parameters
 Параметры генерации.
