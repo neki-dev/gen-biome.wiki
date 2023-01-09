@@ -5,7 +5,7 @@
 const gb = new GenBiome(parameters: MapParameters)
 ```
 - Args
-  - parameters: _[MapParameters](https://github.com/neki-dev/gen-biome/wiki/Параметры-карты)_
+  - parameters: _[MapParameters](https://github.com/neki-dev/gen-biome/wiki/Map-parameters)_
 
 # Layers
 
@@ -14,7 +14,7 @@ const gb = new GenBiome(parameters: MapParameters)
 gb.addLayer(layer: BiomeLayer)
 ```
 - Args
-  - layer: _[BiomeLayer](https://github.com/neki-dev/gen-biome/wiki/Слои)_
+  - layer: _[BiomeLayer](https://github.com/neki-dev/gen-biome/wiki/Layers)_
 
 **Remove all layers from map.**
 ```js
