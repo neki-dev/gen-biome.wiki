@@ -4,7 +4,7 @@ Layering is used for more detailed generation settings.
 
 - ### biomes
 List of layer biomes. 
-  - Type: _[Biome](https://github.com/neki-dev/gen-biome/wiki/Биомы)[]_
+  - Type: _[Biome](https://github.com/neki-dev/gen-biome/wiki/Biomes)[]_
 
 .
 
