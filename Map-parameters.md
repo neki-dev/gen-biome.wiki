@@ -12,7 +12,7 @@ Map height.
 
 - ### layers
 Preset of layers list.
-  - Type: _[BiomeLayer](https://github.com/neki-dev/gen-biome/wiki/Слои)[]_
+  - Type: _[BiomeLayer](https://github.com/neki-dev/gen-biome/wiki/Layers)[]_
   - Default: _[]_
 
 .
