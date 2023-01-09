@@ -23,7 +23,7 @@ Generation parameters.
       - Min: _0.1_
       - Max: _5.0_
 
-    - __bordersPuriry__ - Biome edge cleanliness.
+    - __bordersPurity__ - Biome edge cleanliness.
       - Type: _number_
       - Default: _10_
       - Min: _4_
