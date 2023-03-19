@@ -6,12 +6,12 @@ Biome contains generation parameters and data that will be placed in map matrix.
 Lower and upper biome boundaries. 
 
 Maximum of upper boundary is equal to value of layer parameter `sizeDifference` (default: 1.1)
-  - Type: _object?_
+  - Type: _?object_
     - __min__ - Lower biome boundary.
-      - Type: _number?_
+      - Type: _?number_
       - Default: _0_
     - __max__ - Upper biome boundary.
-      - Type: _number?_
+      - Type: _?number_
 
 .
 
