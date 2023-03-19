@@ -12,12 +12,12 @@ Map height.
 
 - ### layers
 Preset of layers list.
-  - Type: _[BiomeLayer](https://github.com/neki-dev/gen-biome/wiki/Layers)[]_
+  - Type: _?[BiomeLayer](https://github.com/neki-dev/gen-biome/wiki/Layers)[]_
   - Default: _[]_
 
 .
 
 - ### seed
 Preset of generation seed.
-  - Type: _number[]_
+  - Type: _?number[]_
   - Default: `GenBiome.generateRandomSeed()`
