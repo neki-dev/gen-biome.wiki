@@ -6,7 +6,13 @@ Biome contains generation parameters and data that will be placed in map matrix.
 Minimum and maximum biome height limit. 
 
 Maximum height is equal to value of layer parameter `sizeDifference` (default: 1.1)
-  - Type: _[number, number]_
+  - Type: _object_
+    - __min__ - Lower biome height.
+      - Type: _number_
+      - Default: _undefined_
+    - __max__ - Upper biome height.
+      - Type: _number_
+      - Default: _undefined_
 
 .
 
