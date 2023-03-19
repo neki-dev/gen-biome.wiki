@@ -12,19 +12,19 @@ List of layer biomes.
 Generation parameters.
   - Type: _object_
     - __frequencyChange__ - Biome change frequency.
-      - Type: _number_
+      - Type: _?number_
       - Default: _10_
       - Min: _1_
       - Max: _100_
 
     - __sizeDifference__ - Biome size difference.
-      - Type: _number_
+      - Type: _?number_
       - Default: _1.1_
       - Min: _0.1_
       - Max: _5.0_
 
     - __bordersPurity__ - Biome edge cleanliness.
-      - Type: _number_
+      - Type: _?number_
       - Default: _10_
       - Min: _4_
       - Max: _20_
