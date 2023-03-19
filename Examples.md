@@ -36,28 +36,28 @@ const MAP_BIOM_LAYERS: BiomeLayer[] = [
     parameters: {
       frequencyChange: 10,
       sizeDifference: 2.3,
-      bordersPuriry: 10,
+      bordersPurity: 10,
     },
     biomes: [{
       data: { tileIndex: BiomeKey.WATER },
-      breakpoint: [0.0, 0.2],
+      breakpoint: { min: 0.0, max: 0.2 },
     }, {
       data: { tileIndex: BiomeKey.SAND },
-      breakpoint: [0.2, 0.3],
+      breakpoint: { min: 0.2, max: 0.3 },
     }, {
       data: { tileIndex: BiomeKey.GROUND },
-      breakpoint: [0.3],
+      breakpoint: { min: 0.3 },
     }],
   },
   { // MOUNT
     parameters: {
       frequencyChange: 10,
       sizeDifference: 1.3,
-      bordersPuriry: 20,
+      bordersPurity: 20,
     },
     biomes: [{
       data: { tileIndex: BiomeKey.MOUNT },
-      breakpoint: [0.3],
+      breakpoint: { min: 0.3 },
     }],
   },
 ];
